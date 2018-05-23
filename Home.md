@@ -1,5 +1,7 @@
 Welcome to the 52poke-User-Tsiyunli- wiki!<br>
 
+Welcome to the 52poke-User-Tsiyunli- wiki!<br>
+
 ==出版社==
 *[[小学馆]]
 *[[Overlap]]
@@ -458,157 +460,157 @@ Welcome to the 52poke-User-Tsiyunli- wiki!<br>
 |- class="bgwhite"
 | rowspan="4" align=center |2000
 | rowspan="8" align=center |肯德基
-|[[File:宠物小精灵logo.png|50px]]「宠物小精灵」变身精灵翻面布偶
+|[[File:宠物小精灵logo.png]]「宠物小精灵」变身精灵翻面布偶
 |
 |- class="bgwhite"
-|[[File:宠物小精灵logo.png|50px]]「宠物小精灵」宝物盒（6款）
+|[[File:宠物小精灵logo.png]]「宠物小精灵」宝物盒（6款）
 | rowspan="3" |与后面宠物小精灵版的立体拼版、炮弹车属于同期赠品，[[羚邦国际]]授权后转为[[群英社]]授权，红色KFC标志
 |- class="bgwhite"
-|[[File:宠物小精灵logo.png|50px]]「宠物小精灵」立体造型卡（20款）
+|[[File:宠物小精灵logo.png]]「宠物小精灵」立体造型卡（20款）
 |- class="bgwhite"
-|[[File:宠物小精灵logo.png|50px]]「宠物小精灵」魔术卡（18款）
+|[[File:宠物小精灵logo.png]]「宠物小精灵」魔术卡（18款）
 |- class="bgwhite"
 | rowspan="6" align=center |2000-<br>2001
-|[[File:宠物小精灵logo.png|50px]]「宠物小精灵」炮弹车（4款）<br>[[File:神奇宝贝logo.png|50px]]「神奇宝贝」炮弹车（4款）
+|[[File:宠物小精灵logo.png]]「宠物小精灵」炮弹车（4款）<br>[[File:神奇宝贝logo.png|50px]]「神奇宝贝」炮弹车（4款）
 |宠物小精灵版2000年5月生产、羚邦授权后转为群英社，神奇宝贝版2001年、群英社授权，红色KFC标志
 |- class="bgwhite"
-|[[File:宠物小精灵logo.png|50px]]「宠物小精灵」立体拼版（8款）<br>[[File:神奇宝贝logo.png|50px]]「神奇宝贝」立体拼版（8款）
+|[[File:宠物小精灵logo.png]]「宠物小精灵」立体拼版（8款）<br>[[File:神奇宝贝logo.png|50px]]「神奇宝贝」立体拼版（8款）
 |宠物小精灵版2000年5月与炮弹车同批、授权也为羚邦和群英两版、红色KFC标志，神奇宝贝版黑色KFC标志、群英授权。
 |- class="bgwhite"
-|[[File:宠物小精灵logo.png|50px]]「宠物小精灵」徽章（5款）<br>[[File:神奇宝贝logo.png|50px]]「神奇宝贝」徽章（5款）
+|[[File:宠物小精灵logo.png]]「宠物小精灵」徽章（5款）<br>[[File:神奇宝贝logo.png|50px]]「神奇宝贝」徽章（5款）
 |肯德基店员佩戴的宣传品，授权皆为群英社
 |- class="bgwhite"
-|[[File:神奇宝贝logo.png|50px]]「神奇宝贝」卡（18款）+宝贝球圆盘
+|[[File:神奇宝贝logo.png]]「神奇宝贝」卡（18款）+宝贝球圆盘
 |群英授权，2001年新年还送了神奇宝贝利是封
 |- class="bgwhite"
 | rowspan="3" align=center |美年达
-|[[File:神奇宝贝logo.png|50px]]「神奇宝贝」炮弹车
+|[[File:神奇宝贝logo.png]]「神奇宝贝」炮弹车
 | rowspan="2" |据说是买必胜客大拼皮萨赠送，还有似乎是喝美年达集刮刮卡之类才有。与肯德基的除了打上的logo不同外、其他基本相同。群英社授权、2001年8月
 |- class="bgwhite"
-|[[File:神奇宝贝logo.png|50px]]「神奇宝贝」立体拼版
+|[[File:神奇宝贝logo.png]]「神奇宝贝」立体拼版
 |- class="bgwhite"
 | rowspan="2" align=center |2001
-|[[File:神奇宝贝logo.png|50px]]「神奇宝贝」召集令（纪念瓶盖151款、徽章151款、贴纸以及贴纸收集册、促销活动T恤）
+|[[File:神奇宝贝logo.png]]「神奇宝贝」召集令（纪念瓶盖151款、徽章151款、贴纸以及贴纸收集册、促销活动T恤）
 |2001年7-9月暑假期间，群英社授权，五个盖子兑换一个徽章、一个普通盖子可兑换一个纪念盖，还有神奇宝贝包装的易拉罐与瓶装汽水
 |- class="bgwhite"
 | rowspan="5" align=center |大大
-|[[File:神奇宝贝logo.png|50px]]「神奇宝贝」（纹身贴纸150张）
+|[[File:神奇宝贝logo.png]]「神奇宝贝」（纹身贴纸150张）
 | rowspan="10" |Licensed?by?TOP-IN(BVI)?
 |- class="bgwhite"
 | rowspan="8" align=center |2002-<br>2003
-|[[File:神奇宝贝logo.png|50px]]「神奇宝贝」（方形卡150张）
+|[[File:神奇宝贝logo.png]]「神奇宝贝」（方形卡150张）
 |- class="bgwhite"
-|[[File:神奇宝贝logo.png|50px]]「神奇宝贝」（冰箱贴，共两种）
+|[[File:神奇宝贝logo.png]]「神奇宝贝」（冰箱贴，共两种）
 |- class="bgwhite"
-|[[File:神奇宝贝logo.png|50px]]「神奇宝贝」（圆形卡，共三种:进化租闪变卡 水晶贴纸 立体）
+|[[File:神奇宝贝logo.png]]「神奇宝贝」（圆形卡，共三种:进化租闪变卡 水晶贴纸 立体）
 |- class="bgwhite"
-|[[File:神奇宝贝logo.png|50px]]「神奇宝贝」精灵大召集贴纸+贴纸册
+|[[File:神奇宝贝logo.png]]「神奇宝贝」精灵大召集贴纸+贴纸册
 |- class="bgwhite"
 | rowspan="4" align=center |奇多
-|[[File:神奇宝贝logo.png|50px]]「神奇宝贝」（3D旋風卡[圆形]56张+闪变进化卡收藏册）
+|[[File:神奇宝贝logo.png]]「神奇宝贝」（3D旋風卡[圆形]56张+闪变进化卡收藏册）
 |- class="bgwhite"
-|[[File:神奇宝贝logo.png|50px]]「神奇宝贝」（进化比斗卡[方形]93款+进化比斗卡档案册）
+|[[File:神奇宝贝logo.png]]「神奇宝贝」（进化比斗卡[方形]93款+进化比斗卡档案册）
 |- class="bgwhite"
-|[[File:神奇宝贝logo.png|50px]]「神奇宝贝」（拼装卡90张+神奇宝贝之家收纳盒）
+|[[File:神奇宝贝logo.png]]「神奇宝贝」（拼装卡90张+神奇宝贝之家收纳盒）
 |- class="bgwhite"
-|[[File:神奇宝贝logo.png|50px]]「神奇宝贝」奇多圈
+|[[File:神奇宝贝logo.png]]「神奇宝贝」奇多圈
 |- class="bgwhite"
 | align=center |2003
 | align=center |日清
-|[[File:神奇宝贝logo.png|50px]]「神奇宝贝」点心杯 点心面<br>（迷你徽章，点心面抽奖卡 抽奖赠送钥匙扣，冰箱贴150款，方形圆形卡片）
+|[[File:神奇宝贝logo.png]]「神奇宝贝」点心杯 点心面<br>（迷你徽章，点心面抽奖卡 抽奖赠送钥匙扣，冰箱贴150款，方形圆形卡片）
 |- class="bgwhite"
 | rowspan="2" align=center |2003-<br>2004
 | rowspan="3" align=center |乐百氏
-|[[File:神奇宝贝logo.png|50px]]「神奇宝贝」徽章、倍加超神奇闪卡、倍加超站站卡（6款）、倍加超神奇宝贝总动员寻宝图（10款）
+|[[File:神奇宝贝logo.png]]「神奇宝贝」徽章、倍加超神奇闪卡、倍加超站站卡（6款）、倍加超神奇宝贝总动员寻宝图（10款）
 |
 |- class="bgwhite"
-|[[File:神奇宝贝logo.png|50px]]倍加超「神奇宝贝」邮乐园（60款邮贴，10款明信片，集奖赠送毛绒玩具和皮卡丘书包）
+|[[File:神奇宝贝logo.png]]倍加超「神奇宝贝」邮乐园（60款邮贴，10款明信片，集奖赠送毛绒玩具和皮卡丘书包）
 | rowspan="2" |本屌丝当时年龄小只因为上面的画而攒了一堆酸奶瓶，却没有去攒那个明信片，欸，还是太年轻
 |- class="bgwhite"
 | rowspan="5" align=center |2004
-|[[File:神奇宝贝logo.png|50px]]新装倍加超「神奇宝贝」大变身（120款变身幻彩贴纸，10款随排卡，集奖赠送写字板[两款]和水壶[三款]）
+|[[File:神奇宝贝logo.png]]新装倍加超「神奇宝贝」大变身（120款变身幻彩贴纸，10款随排卡，集奖赠送写字板[两款]和水壶[三款]）
 |- class="bgwhite"
 | rowspan="6" align=center |麦当劳
-|[[File:神奇宝贝超世代logo.png|50px]]「神奇宝贝超世代」主题（共八款，精灵球走路）<br>[[File:Pokémon logo Southeast Asia.png|50px]]「Pokémon（Asia logo）」
+|[[File:神奇宝贝超世代logo.png]]「神奇宝贝超世代」主题（共八款，精灵球走路）<br>[[File:Pokémon logo Southeast Asia.png]]「Pokémon（Asia logo）」
 |从未收集齐系列×1。包装上印有超世代的中英文logo，产品名称为「[[精灵宝可梦超世代|神奇宝贝超世代]]」
 |- class="bgwhite"
-|[[File:Advanced Generation Series logo.png|50px]]「ポケットモンスター　アドバンスジェネレーション」<br>[[File:Pokémon logo Southeast Asia.png|50px]]「Pokémon Advanced Generation」<br>「神奇宝贝超世代」主题（共？款，陀螺一套三件）
+|[[File:Advanced Generation Series logo.png]]「ポケットモンスター　アドバンスジェネレーション」<br>[[File:Pokémon logo Southeast Asia.png]]「Pokémon Advanced Generation」<br>「神奇宝贝超世代」主题（共？款，陀螺一套三件）
 |从未收集齐系列×2。包装上印有超世代的日英文logo，产品名称为「神奇宝贝超世代」
 |- class="bgwhite"
-|[[File:Advanced Generation Series logo.png|50px]]「ポケットモンスター　アドバンスジェネレーション」<br>[[File:Pokémon logo Southeast Asia.png|50px]]「Pokémon Advanced Generation」<br>「神奇宝贝超世代」主题（共？款，精灵球陀螺）
+|[[File:Advanced Generation Series logo.png]]「ポケットモンスター　アドバンスジェネレーション」<br>[[File:Pokémon logo Southeast Asia.png]]「Pokémon Advanced Generation」<br>「神奇宝贝超世代」主题（共？款，精灵球陀螺）
 |从未收集齐系列×3。包装上印有超世代的日英文logo，产品名称为「神奇宝贝超世代」
 |- class="bgwhite"
-|[[File:神奇宝贝超世代logo.png|50px]]「神奇宝贝超世代」主题（共4款，陀螺一套两件）<br>[[File:Pokémon logo Southeast Asia.png|50px]]「Pokémon（Asia logo）」
+|[[File:神奇宝贝超世代logo.png]]「神奇宝贝超世代」主题（共4款，陀螺一套两件）<br>[[File:Pokémon logo Southeast Asia.png]]「Pokémon（Asia logo）」
 |从未收集齐系列×4。包装上印有超世代的中文logo和Pokémon的英文logo，产品名称为「神奇宝贝超世代」
 |- class="bgwhite"
 | align=center |2005
-|[[File:Pokémon logo Southeast Asia.png|50px]]「Pokémon Advanced Generation」<br>「神奇宝贝超世代」（共四款，梦幻与波导的勇者主题）
+|[[File:Pokémon logo Southeast Asia.png]]「Pokémon Advanced Generation」<br>「神奇宝贝超世代」（共四款，梦幻与波导的勇者主题）
 |从未收集齐系列×5。包装上印有超世代的英文logo，产品名称为「神奇宝贝超世代」
 |- class="bgwhite"
 | rowspan="3" align=center |2010
-|[[File:Pokémon logo Southeast Asia.png|50px]]「Pokémon（Asia logo）」炫动机关系列（宣传）（共四款）
+|[[File:Pokémon logo Southeast Asia.png]]「Pokémon（Asia logo）」炫动机关系列（宣传）（共四款）
 |不知这一次活动有没有宝可梦主题的食物纸袋，好想get一个<br>玩具包装使用名称为「神奇宝贝炫动机关系列」
 |- class="bgwhite"
 | align=center |明治
-|[[File:Pokémon logo Southeast Asia.png|50px]]「Pokémon（Asia logo）」（包装正面）<br>巧克娃娃巧克力、幻彩巧克力、幻彩花生巧克力（内赠30种贴纸）
+|[[File:Pokémon logo Southeast Asia.png]]「Pokémon（Asia logo）」（包装正面）<br>巧克娃娃巧克力、幻彩巧克力、幻彩花生巧克力（内赠30种贴纸）
 |只看到了广告，并未见过实物
 |- class="bgwhite"
 | align=center |雀巢
-|[[File:Pokémon logo Southeast Asia.png|50px]]「Pokémon（Asia logo）」雀巢奇趣杯Pokemon系列玩具（食玩，共十款）
+|[[File:Pokémon logo Southeast Asia.png]]「Pokémon（Asia logo）」雀巢奇趣杯Pokemon系列玩具（食玩，共十款）
 |当年在电视里做足了广告，能买到的地方却很少，包装是大筒套小筒 大筒装玩偶 小筒装冰淇淋<br>据说当年雀巢还有拼图。
 |- class="bgwhite"
 | align=center |2011
 | align=center |麦当劳
-|[[File:精灵宝可梦logo 简体中文.png|50px]]「精灵宝可梦」水上乐园系列（店内宣传）（共五款）<br>[[File:精灵宝可梦DP logo.png|50px]]「精灵宝可梦DP」（用于店内海报和食物袋）
+|[[File:精灵宝可梦logo 简体中文.png]]「精灵宝可梦」水上乐园系列（店内宣传）（共五款）<br>[[File:精灵宝可梦DP logo.png]]「精灵宝可梦DP」（用于店内海报和食物袋）
 |当年推出正好配合了CCTV6放送[[精灵宝可梦DP|DP动画]]，早先已在台湾发布<br>玩具包装使用名称为「神奇宝贝水上乐园系列」
 |- class="bgwhite"
 | rowspan="2" align=center |2012
 | align=center |明治
-|[[File:Pokémon logo Southeast Asia.png|50px]]「Pokémon（Asia logo）」（包装正面）<br>[[File:精灵宝可梦logo 简体中文.png|50px]]「精灵宝可梦」（包装侧面）<br>巧克娃娃巧克力、幻彩巧克力（内赠30种贴纸）
+|[[File:Pokémon logo Southeast Asia.png]]「Pokémon（Asia logo）」（包装正面）<br>[[File:精灵宝可梦logo 简体中文.png]]「精灵宝可梦」（包装侧面）<br>巧克娃娃巧克力、幻彩巧克力（内赠30种贴纸）
 |只看到了广告，并未见过实物
 |- class="bgwhite"
 | align=center |7-11×多美
-|[[File:精灵宝可梦logo 简体中文.png|50px]]「精灵宝可梦」主题活动（赠送瓷制餐盘）（仅限京津地区）
+|[[File:精灵宝可梦logo 简体中文.png]]「精灵宝可梦」主题活动（赠送瓷制餐盘）（仅限京津地区）
 |711和多美精灵宝可梦合作搞活动，每家店一开门进去就在显眼的地方挂着几款[[多美]]的mc和电动。
 |- class="bgwhite"
 | rowspan="2" align=center |2013
 | align=center |比如世界×多美
-|[[File:精灵宝可梦超级愿望图标.png|50px]]「精灵宝可梦 超级愿望」<br>「精灵宝可梦旋风精灵球活動」、「寻找精灵宝可梦」（僅限北京店、天津店）
+|[[File:精灵宝可梦超级愿望图标.png]]「精灵宝可梦 超级愿望」<br>「精灵宝可梦旋风精灵球活動」、「寻找精灵宝可梦」（僅限北京店、天津店）
 |「活动期间，比如世界开设了精灵宝可梦专区，小朋友可以使用旋风精灵球去捕捉精灵宝可梦;还可以在比如世界内寻找精灵宝可梦玩偶;还可以穿着宝可梦玩偶服，召唤其他小朋友一起进行欢乐大游行，快乐的同时还能抱得奖品归。」本活动也是有多美的参与。
 |- class="bgwhite"
 | align=center |罗森便利店×多美
-| [[File:精灵宝可梦logo 简体中文.png|50px]]「精灵宝可梦」产品入驻罗森（仅限上海罗森便利店）
+| [[File:精灵宝可梦logo 简体中文.png]]「精灵宝可梦」产品入驻罗森（仅限上海罗森便利店）
 |「多美玩具的精灵宝可梦产品已经入驻上海罗森10家便利店内，现在即将开展消费便可集皮卡丘印章换精灵宝可梦礼品的活动哦！活泼可爱的皮卡丘印章，在上海的10家罗森均可get！！」（集齐5个章，均可在上海所有指定的10家罗森店铺内获得巨型精美海报一张。集满20个皮卡丘章：精灵宝可梦主题杯子一个+精灵宝可梦文件夹一份。集满20个皮卡丘章并集齐10家店铺的序列号码（1-10）：精灵宝可梦主题杯子一个+精灵宝可梦文件夹一份+精灵宝可梦神兽形象帽子一个〖2款中的一款；神兽分别为：捷克罗姆、雷希拉姆〗
 |- class="bgwhite"
 | align=center |2014
 | align=center |肯德基
-|[[File:精灵宝可梦logo 简体中文.png|50px]]「精灵宝可梦」<br>[[File:Pokémon logo Southeast Asia.png|50px]]「Pokémon（Asia logo）」（爱奇艺宣传）<br>皮卡丘主题系列（共五款）
+|[[File:精灵宝可梦logo 简体中文.png]]「精灵宝可梦」<br>[[File:Pokémon logo Southeast Asia.png]]「Pokémon（Asia logo）」（爱奇艺宣传）<br>皮卡丘主题系列（共五款）
 |本屌丝唯一「吃」齐的一套，还清楚的记得当时一个星期的中午饭都贡献给肯德基了，每天包里背着重复的玩具前前后后跑了四家店才凑齐五款，满眼辛酸泪啊
 |- class="bgwhite"
 | rowspan="2" align=center |2015
 | rowspan="3" align=center |优衣库
-|[[File:Pokémon logo Southeast Asia.png|50px]]「Pokémon（Asia logo）」（使用于商品包装和铭牌）<br>[[File:神奇寶貝XY 中國大陸圖標.png|50px]]「精灵宝可梦XY」（使用于商品铭牌）<br>印花短袖T恤、短裤童装、HEATTECH童装圆领T恤
+|[[File:Pokémon logo Southeast Asia.png]]「Pokémon（Asia logo）」（使用于商品包装和铭牌）<br>[[File:神奇寶貝XY 中國大陸圖標.png]]「精灵宝可梦XY」（使用于商品铭牌）<br>印花短袖T恤、短裤童装、HEATTECH童装圆领T恤
 |童装の怨念×1。<br>部分店内宣传写为了「宠物小精灵XY」
 |- class="bgwhite"
-|[[File:神奇寶貝XY 中國大陸圖標.png|50px]]「精灵宝可梦XY」<br>HEATTECH童装圆领T恤
+|[[File:神奇寶貝XY 中國大陸圖標.png]]「精灵宝可梦XY」<br>HEATTECH童装圆领T恤
 |童装の怨念×2，
 |- class="bgwhite"
 | align=center |2016
-|[[File:Pokémon logo Southeast Asia.png|50px]]「Pokémon（Asia logo）」（使用于铭牌上）<br>[[File:Pokémon TCG logo.png|50px]]「Pokémon Trading Card Game（English version logo）」（使用于店内宣传）<br>[[File:精灵宝可梦logo 简体中文.png|50px]]「精灵宝可梦」（使用于店内宣传）<br>TCG主题印花长袖T恤童装
+|[[File:Pokémon logo Southeast Asia.png]]「Pokémon（Asia logo）」（使用于铭牌上）<br>[[File:Pokémon TCG logo.png]]「Pokémon Trading Card Game（English version logo）」（使用于店内宣传）<br>[[File:精灵宝可梦logo 简体中文.png]]「精灵宝可梦」（使用于店内宣传）<br>TCG主题印花长袖T恤童装
 |童装の怨念×3，大陆貌似从三月份开始就有卖了，七月份看到在台湾也开始卖了。虽然是童装但忍不住买了两件
 |- class="bgwhite" 
 | rowspan="2" align=center |2016-<br>2017
 | align=center |7-11
-|[[File:精灵宝可梦logo 简体中文.png|50px]]「精灵宝可梦」光临7-ELEVEn喽！（华南地区除外）<br>精灵宝可梦豆沙面包、精灵宝可梦爆米花系列（四种口味）、精灵宝可梦薯片系列（两种口味）、精灵宝可梦奶黄包
+|[[File:精灵宝可梦logo 简体中文.png]]「精灵宝可梦」光临7-ELEVEn喽！（华南地区除外）<br>精灵宝可梦豆沙面包、精灵宝可梦爆米花系列（四种口味）、精灵宝可梦薯片系列（两种口味）、精灵宝可梦奶黄包
 |12月5日起第一弹活动：购买任一款精灵宝可梦商品+美汁源淳萃橙或淳萃柠350ml一瓶，即可免费获赠限量版“精灵宝可梦文件夹”1个！（文件夹共四款）<br>12月22日起第二弹活动：使用银联闪付支付48元以上赠送限量版皮卡丘大毛巾。<br>转发微博抽奖赠送「超大尺寸“卡比兽”毛绒玩具」、「一米多高皮卡丘毛绒玩具」、「精灵宝可梦“精美”礼品（木木枭、火斑喵、球球海狮毛绒玩具）」，店内购买精灵宝可梦商品赠送贴纸。<br>1月1日起第三弹活动：购买指定商品赠送 手袋（一款）、冰箱贴（四款）、红包袋（三款）。转发微博抽奖赠送毛绒玩具和拼装模型。
 |- class="bgwhite"
 | align=center |松下电器
-|[[File:Pokémon logo Southeast Asia.png|50px]]「Pokémon（Asia logo）」<br>皮卡丘碱性五、七号电池
+|[[File:Pokémon logo Southeast Asia.png]]「Pokémon（Asia logo）」<br>皮卡丘碱性五、七号电池
 |松下在诸多亚洲国家都有与宝可梦合作款的电池推出，泰国和大陆这款莫名使用了红底logo，其他国家大都使用新版ASIA logo
 |- class="bgwhite"
 | rowspan="16" align=center |2017
 | align=center |肯德基
-|[[File:精灵宝可梦logo 简体中文.png|50px]]「精灵宝可梦」「PikaPika! 春游去」<br>共四款：活力皮卡丘、春困皮卡丘、娇羞皮卡丘、霸气皮卡丘
+|[[File:精灵宝可梦logo 简体中文.png]]「精灵宝可梦」「PikaPika! 春游去」<br>共四款：活力皮卡丘、春困皮卡丘、娇羞皮卡丘、霸气皮卡丘
 |买皮卡丘套餐送皮卡丘春游系列玩具。<br>全国限量114万个，4月22日开售
 |- class="bgwhite"
 | align=center |优衣库×任天堂
@@ -616,53 +618,53 @@ Welcome to the 52poke-User-Tsiyunli- wiki!<br>
 |5月19日大陆同步发售、台湾和香港则是5月26日发售（台湾旗舰店和网店19日发售），其中精灵宝可梦主题有五款、分别由日本、美国、泰国、香港地区玩家设计。<br>大陆官网及商品铭牌写为了「口袋妖怪」
 |- class="bgwhite"
 | align=center |伊利味可滋
-|[[File:精灵宝可梦logo 简体中文.png|50px]]「精灵宝可梦」<br>木瓜/香蕉/咖啡/巧克力/哈密瓜牛奶
+|[[File:精灵宝可梦logo 简体中文.png]]「精灵宝可梦」<br>木瓜/香蕉/咖啡/巧克力/哈密瓜牛奶
 | rowspan="10" |Licensed by [[阿里巴巴影业集团]]<br>五月下旬开始在天猫精灵宝可梦官方店发售。早在去年曾有传出淘宝对售卖宝可梦商品的商户加收4%（？）版权费用、大概即是为此次活动准备，另多美和SKATER亦有参与、直接售卖日版商品、而非为大陆地区特殊授权商品。<br>此次活动在店铺宣传图及商品上除使用中文logo外、亦使用了拉丁文logo。梦洁和Rockbear在商品包装上亦写「宠物小精灵」、「小精灵」{{tt|*|rockbear将WeChat壁纸兑换链接误写为「精灵宝梦可」}}；电影官微亦有使用「神奇宝贝」、「小精灵」等旧译名。<br>淘票票在此期间推出「皮卡丘来了！」主题票据。<br>八月天猫国际Pokèmon Pop-up Store开业，以Pokèmon Center名义加入精灵宝可梦官方店
 |- class="bgwhite"
 | align=center |阿芙
-|[[File:精灵宝可梦logo 简体中文.png|50px]]「精灵宝可梦」合作款<br>[[File:Pokémon logo English.png|50px]]「Pokèmon」<br>阿芙玫瑰提亮焕肤精油面膜（10种样式）、阿芙玫瑰精油眼罩（4种样式）、阿芙神采美目复方油、阿芙舒缓轻护防晒乳、阿芙大马士革玫瑰纯露、阿芙玫瑰焕白套装、亮颜气垫修容霜、玫瑰花瓣洁面晶、玫瑰之吻润唇膏、玫瑰滋养精油护手霜
+|[[File:精灵宝可梦logo 简体中文.png]]「精灵宝可梦」合作款<br>[[File:Pokémon logo English.png]]「Pokèmon」<br>阿芙玫瑰提亮焕肤精油面膜（10种样式）、阿芙玫瑰精油眼罩（4种样式）、阿芙神采美目复方油、阿芙舒缓轻护防晒乳、阿芙大马士革玫瑰纯露、阿芙玫瑰焕白套装、亮颜气垫修容霜、玫瑰花瓣洁面晶、玫瑰之吻润唇膏、玫瑰滋养精油护手霜
 |- class="bgwhite"
 | align=center |菲安妮
-|[[File:精灵宝可梦logo 简体中文.png|50px]]「精灵宝可梦」<br>皮卡丘/小火龙/妙蛙种子/杰尼龟长款钱包、皮卡丘短款钱包、宝可梦/小火龙双肩包、皮卡丘卡片夹、皮卡丘挂饰、皮卡丘/妙蛙种子/杰尼龟手提包、宝可梦斜挎包、宝可梦波士顿包、宝可梦托特包、宝可梦藏宝盒、皮卡丘双面子母包、电脑包、小方包、皮卡丘双肩包×3、宝可梦银包、宝可梦零钱包×3、宝可梦钥匙扣×6、马鞍包
+|[[File:精灵宝可梦logo 简体中文.png]]「精灵宝可梦」<br>皮卡丘/小火龙/妙蛙种子/杰尼龟长款钱包、皮卡丘短款钱包、宝可梦/小火龙双肩包、皮卡丘卡片夹、皮卡丘挂饰、皮卡丘/妙蛙种子/杰尼龟手提包、宝可梦斜挎包、宝可梦波士顿包、宝可梦托特包、宝可梦藏宝盒、皮卡丘双面子母包、电脑包、小方包、皮卡丘双肩包×3、宝可梦银包、宝可梦零钱包×3、宝可梦钥匙扣×6、马鞍包
 |- class="bgwhite"
 | align=center |兰瑟
-|[[File:精灵宝可梦logo 简体中文.png|50px]]「精灵宝可梦」<br>[[File:Pokémon logo English.png|50px]]「Pokèmon」<br>兰瑟莹润无瑕气垫CC霜、晶致焕白防晒粉饼、鲤鱼王/胖丁/皮卡丘/伊布宝可梦三色眼影、按钮唇膏×6、炫色水唇釉×6、电极睫毛膏、眼线胶笔、护手霜×6套盒、微笑腮红合作款橘粉×3、萌动清新套盒皮卡丘套装
+|[[File:精灵宝可梦logo 简体中文.png]]「精灵宝可梦」<br>[[File:Pokémon logo English.png]]「Pokèmon」<br>兰瑟莹润无瑕气垫CC霜、晶致焕白防晒粉饼、鲤鱼王/胖丁/皮卡丘/伊布宝可梦三色眼影、按钮唇膏×6、炫色水唇釉×6、电极睫毛膏、眼线胶笔、护手霜×6套盒、微笑腮红合作款橘粉×3、萌动清新套盒皮卡丘套装
 |- class="bgwhite"
 | align=center |潮宏基珠宝
-|[[File:精灵宝可梦logo 简体中文.png|50px]]「精灵宝可梦」<br>[[File:Pokémon logo English.png|50px]]「Pokèmon」<br>[[File:Pokémon ASIA logo.png|50px]]「Pokémon ASIA」<br>皮卡丘微笑黄金串珠、皮卡丘金币、趣萌皮卡丘黄金吊坠、皮卡丘欢呼黄金吊坠、皮卡丘黄金吊坠、皮卡丘金币、皮卡丘欢呼吊坠、皮卡丘K金手链、皮卡丘K金吊坠、皮卡丘闪电黄金手链、精灵球黄金手链
+|[[File:精灵宝可梦logo 简体中文.png]]「精灵宝可梦」<br>[[File:Pokémon logo English.png]]「Pokèmon」<br>[[File:Pokémon ASIA logo.png|50px]]「Pokémon ASIA」<br>皮卡丘微笑黄金串珠、皮卡丘金币、趣萌皮卡丘黄金吊坠、皮卡丘欢呼黄金吊坠、皮卡丘黄金吊坠、皮卡丘金币、皮卡丘欢呼吊坠、皮卡丘K金手链、皮卡丘K金吊坠、皮卡丘闪电黄金手链、精灵球黄金手链
 |- class="bgwhite"
 | align=center |梦洁
-|[[File:精灵宝可梦logo 简体中文.png|50px]]「精灵宝可梦」<br>[[File:Pokémon logo English.png|50px]]「Pokèmon」<br>皮卡丘套件、皮卡丘PIKAPIKA套件×2、皮卡丘抱枕系列×4、皮卡丘防滑拖鞋×3、春秋盖毯、夏凉被
+|[[File:精灵宝可梦logo 简体中文.png]]「精灵宝可梦」<br>[[File:Pokémon logo English.png]]「Pokèmon」<br>皮卡丘套件、皮卡丘PIKAPIKA套件×2、皮卡丘抱枕系列×4、皮卡丘防滑拖鞋×3、春秋盖毯、夏凉被
 |- class="bgwhite"
 | align=center |稚优泉
-|[[File:精灵宝可梦logo 简体中文.png|50px]]「精灵宝可梦」<br>气垫BB×2、染唇液×5、四色眼影×2、气垫素颜霜、口红集结令（五款口红套装）、唇釉集结令（五款）
+|[[File:精灵宝可梦logo 简体中文.png]]「精灵宝可梦」<br>气垫BB×2、染唇液×5、四色眼影×2、气垫素颜霜、口红集结令（五款口红套装）、唇釉集结令（五款）
 |- class="bgwhite"
 | align=center |AMH
-|[[File:精灵宝可梦logo 简体中文.png|50px]]「精灵宝可梦」<br>[[File:Pokémon logo English.png|50px]]「Pokèmon」<br>[[File:Pokémon ASIA logo.png|50px]]「Pokémon ASIA」<br>短袖T恤×13、短裤×1、长袖××21、长裤×2
+|[[File:精灵宝可梦logo 简体中文.png]]「精灵宝可梦」<br>[[File:Pokémon logo English.png]]「Pokèmon」<br>[[File:Pokémon ASIA logo.png]]「Pokémon ASIA」<br>短袖T恤×13、短裤×1、长袖××21、长裤×2
 |- class="bgwhite"
 | align=center |得力
-|[[File:精灵宝可梦logo 简体中文.png|50px]]「精灵宝可梦」<br>皮卡丘系列削笔机×3、16K缝线本×4、A5缝线本×4、A6缝线本×4、胶套本×4、日记胶套本×4、螺旋本×4、油画棒（12/18/24/36色）、六角书写铅笔×2、橡皮擦（2种×4+1）、全针管笔芯、修正带套装、方形笔头荧光笔、文具盒×3、笔袋（2种×3+3+2+3+3）、透明尺套装、塑料直尺、学生剪刀、转笔刀、文具礼盒、B5缝线本×4、绘图铅笔（2B+HB）
+|[[File:精灵宝可梦logo 简体中文.png]]「精灵宝可梦」<br>皮卡丘系列削笔机×3、16K缝线本×4、A5缝线本×4、A6缝线本×4、胶套本×4、日记胶套本×4、螺旋本×4、油画棒（12/18/24/36色）、六角书写铅笔×2、橡皮擦（2种×4+1）、全针管笔芯、修正带套装、方形笔头荧光笔、文具盒×3、笔袋（2种×3+3+2+3+3）、透明尺套装、塑料直尺、学生剪刀、转笔刀、文具礼盒、B5缝线本×4、绘图铅笔（2B+HB）
 |- class="bgwhite"
 | align=center |rockbear
-|[[File:精灵宝可梦logo 简体中文.png|50px]]「精灵宝可梦」<br>皮卡丘萌家族钢化彩膜、皮卡丘幸运指环支架套装、皮卡丘/胖丁/妙蛙种子iPhone数据线、皮卡丘小精灵数据线套装（皮卡丘/胖丁/妙蛙种子）、皮卡丘充电器、皮卡丘可爱迷你小风扇、皮卡丘可爱PU多功能数码旅行收纳包、手机壳×2、皮卡丘梦想伙伴电脑包、皮卡丘微景观充电宝、粘贴手机支架×4
+|[[File:精灵宝可梦logo 简体中文.png]]「精灵宝可梦」<br>皮卡丘萌家族钢化彩膜、皮卡丘幸运指环支架套装、皮卡丘/胖丁/妙蛙种子iPhone数据线、皮卡丘小精灵数据线套装（皮卡丘/胖丁/妙蛙种子）、皮卡丘充电器、皮卡丘可爱迷你小风扇、皮卡丘可爱PU多功能数码旅行收纳包、手机壳×2、皮卡丘梦想伙伴电脑包、皮卡丘微景观充电宝、粘贴手机支架×4
 |- class="bgwhite"
 | align=center |GAP
-|[[File:精灵宝可梦logo 简体中文.png|50px]]「精灵宝可梦」<br>[[File:Pokémon ASIA logo.png|50px]]「Pokémon ASIA」<br>印花T恤（6款）+连帽卫衣（3款）+童装（32款×45）
+|[[File:精灵宝可梦logo 简体中文.png]]「精灵宝可梦」<br>[[File:Pokémon ASIA logo.png]]「Pokémon ASIA」<br>印花T恤（6款）+连帽卫衣（3款）+童装（32款×45）
 | rowspan="2" |GAP和狮王也在精灵宝可梦官方店的加盟行列中，但是滞后于其他品牌公布相关活动产品。
 |- class="bgwhite"
 | align=center |狮王
-|[[File:精灵宝可梦logo 简体中文.png|50px]]「精灵宝可梦」<br>[[File:Pokémon logo English.png|50px]]「Pokèmon」<br>[[File:Pokémon ASIA logo.png|50px]]「Pokémon ASIA」<br>化妆包套装、洗漱包套装、口腔护理旅行套装（3种）、小狮王宝可梦罐、小狮王牙膏牙刷旅行套装、小狮王儿童牙刷、小狮王木糖醇儿童牙膏×2
+|[[File:精灵宝可梦logo 简体中文.png]]「精灵宝可梦」<br>[[File:Pokémon logo English.png]]「Pokèmon」<br>[[File:Pokémon ASIA logo.png]]「Pokémon ASIA」<br>化妆包套装、洗漱包套装、口腔护理旅行套装（3种）、小狮王宝可梦罐、小狮王牙膏牙刷旅行套装、小狮王儿童牙刷、小狮王木糖醇儿童牙膏×2
 |- class="bgwhite"
 | rowspan="2" align=center |7-11
-|[[File:精灵宝可梦logo 简体中文.png|50px]]「精灵宝可梦」礼品大集合喽！！！
+|[[File:精灵宝可梦logo 简体中文.png]]「精灵宝可梦」礼品大集合喽！！！
 |11月6日-11月26日，购买指定商品赠送文件夹（两款）、徽章（五款）；11月27日-12月17日，购买指定商品赠送手机支架、手机数据线收纳盒、靠垫。
 |- class="bgwhite"
-|[[File:精灵宝可梦logo 简体中文.png|50px]]「精灵宝可梦」束口袋
+|[[File:精灵宝可梦logo 简体中文.png]]「精灵宝可梦」束口袋
 |7-Select零食大礼包
 |- class="bgwhite"
 | align=center |2018
 | align=center |肯德基
-|[[File:精灵宝可梦logo 简体中文.png|50px]]「精灵宝可梦」<br>PIKAPIKA 萌翻新春<br>共四款：福气皮卡丘、旺财皮卡丘、添运皮卡丘、倾心皮卡丘
+|[[File:精灵宝可梦logo 简体中文.png]]「精灵宝可梦」<br>PIKAPIKA 萌翻新春<br>共四款：福气皮卡丘、旺财皮卡丘、添运皮卡丘、倾心皮卡丘
 |买新春皮卡丘套餐送皮卡丘新春玩具一个，博报堂
 |}
 
@@ -680,7 +682,7 @@ Welcome to the 52poke-User-Tsiyunli- wiki!<br>
 | rowspan=4 |宠物小精灵收藏品系列
 |收藏品小精灵
 |共39组
-| rowspan="19"|羚邦影视（国际）有限公司特许1998<br>?任天堂??AULDEY?TOMY<br>[[File:宠物小精灵logo.png|100px]]
+| rowspan="19"|羚邦影视（国际）有限公司特许1998<br>?任天堂??AULDEY?TOMY<br>[[File:宠物小精灵logo.png]]
 | rowspan="20"|奥迪双钻代理[[多美|TOMY]]
 |- class="bgwhite"
 |收藏品小精灵两只装
@@ -756,31 +758,31 @@ Welcome to the 52poke-User-Tsiyunli- wiki!<br>
 |2004
 |可动神奇宝贝
 |共4组<br>（火稚鸡/水跃鱼/木守宫/皮卡丘）
-|?2004 Pokèmon,?1995-2004 Nintendo/Creatures inc./GAME FREAK.inc.<br>[[File:Pokémon logo English.png|100px]]<br>[[File:POKéMON SEASON 6.jpg|100px]]
+|?2004 Pokèmon,?1995-2004 Nintendo/Creatures inc./GAME FREAK.inc.<br>[[File:Pokémon logo English.png]]<br>[[File:POKéMON SEASON 6.jpg|100px]]
 |广州欢乐反斗城玩具有限公司（即现瑞华行）代理欧美版[[万代]]盒装可动模型，仅加有中文腰封、其余为欧美版原装，而后引进弹射精灵球等系列未做本地化处理。
 |}
 
 ===官网===
-*[http://cn.portal-pokemon.com/ 精灵宝可梦中文官方网站]
-*[http://www.pokemon-sunmoon-cn.com/sc 《精灵宝可梦 太阳／月亮》官方网站]
-**[http://www.pokemon-sunmoon-cn.com/usum/sc 《精灵宝可梦 究极之日／究极之月》官方网站]
-**[http://www.apppokemon.com/koiking/sc 《跳跃吧！鲤鱼王》官方网站]
-*[http://www.pokemon-sun-moon.cn 精灵宝可梦动画官方网站]
-**[http://www.pokemon-sun-moon.cn/campaign/?utm_campaign=201612&utm_medium=Flyer&utm_source=711  7-11×精灵宝可梦活动页面]
-*[http://jya.cn/?page_id=394 杰外动漫精灵宝可梦专页]
-**[http://jya.cn/?p=1392 精灵宝可梦大陆地区正式名称发布会]
-*[http://www.dm1999.com/worksCenter_78.html 迪美精灵宝可梦专页]
-*[https://weibo.com/u/6305628151 Pokemon精灵宝可梦官方新浪微博]
-*[https://weibo.com/u/5098946231 电影精灵宝可梦官方新浪微博]
-*[http://v.qq.com/vplus/38f05872d099d7cc3d9d36e561cdbe5c/videos Pokémon精灵宝可梦腾讯视频频道]
-*[https://i.youku.com/i/UMzkzNTk3MDI1Ng== 宝可梦究极之日究极之月优酷官方账号]
-*[http://mp.weixin.qq.com/s/IdwUwTolQjJdKtAgbks9VA Pokemon精灵宝可梦乐园官方微信公众号]
-**[https://yuba.douyu.com/group/857558 Pokemon精灵宝可梦乐园斗鱼直播室]
-*[https://www.tmall.hk/wow/taopiaopiao/act/pokemon 天猫精灵宝可梦官方店活动页面]
-*[https://otakumode.tmall.hk/p/rd741104.htm 天猫国际Pokèmon Pop-up Store]
-*[http://tomy.cn/toy/pokemon 多美精灵宝可梦专页]
-*[http://kid.qq.com/tomy/pokemon 腾讯儿童精灵宝可梦专区]
-*[http://www.iqiyi.com/dongman/pokemonbw.html 爱奇艺精灵宝可梦专区]
+*[http://cn.portal-pokemon.com/ 精灵宝可梦中文官方网站]<br>
+*[http://www.pokemon-sunmoon-cn.com/sc 《精灵宝可梦 太阳／月亮》官方网站]<br>
+**[http://www.pokemon-sunmoon-cn.com/usum/sc 《精灵宝可梦 究极之日／究极之月》官方网站]<br>
+**[http://www.apppokemon.com/koiking/sc 《跳跃吧！鲤鱼王》官方网站]<br>
+*[http://www.pokemon-sun-moon.cn 精灵宝可梦动画官方网站]<br>
+**[http://www.pokemon-sun-moon.cn/campaign/?utm_campaign=201612&utm_medium=Flyer&utm_source=711  7-11×精灵宝可梦活动页面]<br>
+*[http://jya.cn/?page_id=394 杰外动漫精灵宝可梦专页]<br>
+**[http://jya.cn/?p=1392 精灵宝可梦大陆地区正式名称发布会]<br>
+*[http://www.dm1999.com/worksCenter_78.html 迪美精灵宝可梦专页]<br>
+*[https://weibo.com/u/6305628151 Pokemon精灵宝可梦官方新浪微博]<br>
+*[https://weibo.com/u/5098946231 电影精灵宝可梦官方新浪微博]<br>
+*[http://v.qq.com/vplus/38f05872d099d7cc3d9d36e561cdbe5c/videos Pokémon精灵宝可梦腾讯视频频道]<br>
+*[https://i.youku.com/i/UMzkzNTk3MDI1Ng== 宝可梦究极之日究极之月优酷官方账号]<br>
+*[http://mp.weixin.qq.com/s/IdwUwTolQjJdKtAgbks9VA Pokemon精灵宝可梦乐园官方微信公众号]<br>
+**[https://yuba.douyu.com/group/857558 Pokemon精灵宝可梦乐园斗鱼直播室]<br>
+*[https://www.tmall.hk/wow/taopiaopiao/act/pokemon 天猫精灵宝可梦官方店活动页面]<br>
+*[https://otakumode.tmall.hk/p/rd741104.htm 天猫国际Pokèmon Pop-up Store]<br>
+*[http://tomy.cn/toy/pokemon 多美精灵宝可梦专页]<br>
+*[http://kid.qq.com/tomy/pokemon 腾讯儿童精灵宝可梦专区]<br>
+*[http://www.iqiyi.com/dongman/pokemonbw.html] 爱奇艺精灵宝可梦专区<br>
 
 ===M17点映及正式名称发布会===
 会场周边：发布会限定皮卡丘圆扇、发布会限定纪念T恤
