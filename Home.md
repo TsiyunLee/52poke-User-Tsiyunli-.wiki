@@ -471,13 +471,13 @@ Welcome to the 52poke-User-Tsiyunli- wiki!<br>
 |[[File:宠物小精灵logo.png]]「宠物小精灵」魔术卡（18款）
 |- class="bgwhite"
 | rowspan="6" align=center |2000-<br>2001
-|[[File:宠物小精灵logo.png]]「宠物小精灵」炮弹车（4款）<br>[[File:神奇宝贝logo.png|50px]]「神奇宝贝」炮弹车（4款）
+|[[File:宠物小精灵logo.png]]「宠物小精灵」炮弹车（4款）<br>[[File:神奇宝贝logo.png]]「神奇宝贝」炮弹车（4款）
 |宠物小精灵版2000年5月生产、羚邦授权后转为群英社，神奇宝贝版2001年、群英社授权，红色KFC标志
 |- class="bgwhite"
-|[[File:宠物小精灵logo.png]]「宠物小精灵」立体拼版（8款）<br>[[File:神奇宝贝logo.png|50px]]「神奇宝贝」立体拼版（8款）
+|[[File:宠物小精灵logo.png]]「宠物小精灵」立体拼版（8款）<br>[[File:神奇宝贝logo.png]]「神奇宝贝」立体拼版（8款）
 |宠物小精灵版2000年5月与炮弹车同批、授权也为羚邦和群英两版、红色KFC标志，神奇宝贝版黑色KFC标志、群英授权。
 |- class="bgwhite"
-|[[File:宠物小精灵logo.png]]「宠物小精灵」徽章（5款）<br>[[File:神奇宝贝logo.png|50px]]「神奇宝贝」徽章（5款）
+|[[File:宠物小精灵logo.png]]「宠物小精灵」徽章（5款）<br>[[File:神奇宝贝logo.png]]「神奇宝贝」徽章（5款）
 |肯德基店员佩戴的宣传品，授权皆为群英社
 |- class="bgwhite"
 |[[File:神奇宝贝logo.png]]「神奇宝贝」卡（18款）+宝贝球圆盘
@@ -763,26 +763,26 @@ Welcome to the 52poke-User-Tsiyunli- wiki!<br>
 |}
 
 ===官网===
-*[http://cn.portal-pokemon.com/ 精灵宝可梦中文官方网站]<br>
-*[http://www.pokemon-sunmoon-cn.com/sc 《精灵宝可梦 太阳／月亮》官方网站]<br>
-**[http://www.pokemon-sunmoon-cn.com/usum/sc 《精灵宝可梦 究极之日／究极之月》官方网站]<br>
-**[http://www.apppokemon.com/koiking/sc 《跳跃吧！鲤鱼王》官方网站]<br>
-*[http://www.pokemon-sun-moon.cn 精灵宝可梦动画官方网站]<br>
-**[http://www.pokemon-sun-moon.cn/campaign/?utm_campaign=201612&utm_medium=Flyer&utm_source=711  7-11×精灵宝可梦活动页面]<br>
-*[http://jya.cn/?page_id=394 杰外动漫精灵宝可梦专页]<br>
-**[http://jya.cn/?p=1392 精灵宝可梦大陆地区正式名称发布会]<br>
-*[http://www.dm1999.com/worksCenter_78.html 迪美精灵宝可梦专页]<br>
-*[https://weibo.com/u/6305628151 Pokemon精灵宝可梦官方新浪微博]<br>
-*[https://weibo.com/u/5098946231 电影精灵宝可梦官方新浪微博]<br>
-*[http://v.qq.com/vplus/38f05872d099d7cc3d9d36e561cdbe5c/videos Pokémon精灵宝可梦腾讯视频频道]<br>
-*[https://i.youku.com/i/UMzkzNTk3MDI1Ng== 宝可梦究极之日究极之月优酷官方账号]<br>
-*[http://mp.weixin.qq.com/s/IdwUwTolQjJdKtAgbks9VA Pokemon精灵宝可梦乐园官方微信公众号]<br>
-**[https://yuba.douyu.com/group/857558 Pokemon精灵宝可梦乐园斗鱼直播室]<br>
-*[https://www.tmall.hk/wow/taopiaopiao/act/pokemon 天猫精灵宝可梦官方店活动页面]<br>
-*[https://otakumode.tmall.hk/p/rd741104.htm 天猫国际Pokèmon Pop-up Store]<br>
-*[http://tomy.cn/toy/pokemon 多美精灵宝可梦专页]<br>
-*[http://kid.qq.com/tomy/pokemon 腾讯儿童精灵宝可梦专区]<br>
-*[http://www.iqiyi.com/dongman/pokemonbw.html] 爱奇艺精灵宝可梦专区<br>
+*![](http://cn.portal-pokemon.com/) 精灵宝可梦中文官方网站<br>
+*![](http://www.pokemon-sunmoon-cn.com/sc) 《精灵宝可梦 太阳／月亮》官方网站<br>
+**![](http://www.pokemon-sunmoon-cn.com/usum/sc) 《精灵宝可梦 究极之日／究极之月》官方网站<br>
+**![](http://www.apppokemon.com/koiking/sc) 《跳跃吧！鲤鱼王》官方网站<br>
+*![](http://www.pokemon-sun-moon.cn) 精灵宝可梦动画官方网站<br>
+**![](http://www.pokemon-sun-moon.cn/campaign/?utm_campaign=201612&utm_medium=Flyer&utm_source=711)  7-11×精灵宝可梦活动页面<br>
+*![](http://jya.cn/?page_id=394) 杰外动漫精灵宝可梦专页<br>
+**![](http://jya.cn/?p=1392) 精灵宝可梦大陆地区正式名称发布会<br>
+*![](http://www.dm1999.com/worksCenter_78.html) 迪美精灵宝可梦专页<br>
+*![](https://weibo.com/u/6305628151) Pokemon精灵宝可梦官方新浪微博<br>
+*![](https://weibo.com/u/5098946231) 电影精灵宝可梦官方新浪微博<br>
+*![](http://v.qq.com/vplus/38f05872d099d7cc3d9d36e561cdbe5c/videos) Pokémon精灵宝可梦腾讯视频频道<br>
+*![](https://i.youku.com/i/UMzkzNTk3MDI1Ng==) 宝可梦究极之日究极之月优酷官方账号<br>
+*![](http://mp.weixin.qq.com/s/IdwUwTolQjJdKtAgbks9VA) Pokemon精灵宝可梦乐园官方微信公众号<br>
+**![](https://yuba.douyu.com/group/857558) Pokemon精灵宝可梦乐园斗鱼直播室<br>
+*![](https://www.tmall.hk/wow/taopiaopiao/act/pokemon) 天猫精灵宝可梦官方店活动页面<br>
+*![](https://otakumode.tmall.hk/p/rd741104.htm) 天猫国际Pokèmon Pop-up Store<br>
+*![](http://tomy.cn/toy/pokemon) 多美精灵宝可梦专页<br>
+*![](http://kid.qq.com/tomy/pokemon) 腾讯儿童精灵宝可梦专区<br>
+*![](http://www.iqiyi.com/dongman/pokemonbw.html) 爱奇艺精灵宝可梦专区<br>
 
 ===M17点映及正式名称发布会===
 会场周边：发布会限定皮卡丘圆扇、发布会限定纪念T恤
